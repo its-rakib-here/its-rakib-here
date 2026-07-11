@@ -86,5 +86,5 @@ Through these projects, I gained experience with user authentication, CRUD opera
 
 ## Connect With Me
 
-- LinkedIn: https://linkedin.com/in/your-linkedin](https://www.linkedin.com/in/rakibul-islam-rakib-885518252
+- LinkedIn: https://www.linkedin.com/in/rakibul-islam-rakib-885518252/
 - Email: mdrakibr883@gmail.com
