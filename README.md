@@ -11,13 +11,11 @@ I'm continuously learning, improving my development practices, and building prod
 ## 🚀 Tech Stack
 
 ### Mobile Development
-
 * Flutter
 * Dart
 * Android (Java)
 
 ### Backend & Cloud
-
 * Firebase Authentication
 * Cloud Firestore
 * Firebase Cloud Messaging
@@ -26,18 +24,15 @@ I'm continuously learning, improving my development practices, and building prod
 * REST APIs
 
 ### Databases
-
 * Firestore
 * PostgreSQL
 * MySQL
 * SQLite
 
 ### State Management
-
 * Riverpod
 
 ### Tools
-
 * Git
 * GitHub
 * Android Studio
@@ -49,12 +44,36 @@ I'm continuously learning, improving my development practices, and building prod
 
 ## 📱 Featured Projects
 
-### 🛒 E-Commerce App (Flutter + Firebase)
-
-A modern e-commerce application built with Flutter using Firebase as the backend and Riverpod for state management. The project follows a clean and scalable architecture while providing a complete online shopping experience.
+### 🗣️ SpeakMate — AI English Speaking Partner (Flutter + Supabase)
+An AI-powered English speaking and grammar-correction app built for Bangladeshi learners — students, job seekers, and professionals. Positioned as an AI speaking coach rather than a course app, with a premium, minimal Material 3 Expressive design and voice interaction as the signature feature.
 
 **Key Features**
+* Voice + Text AI Conversation Partner
+* Silent Grammar Correction & Natural Phrasing Suggestions
+* Fluency & Confidence Scoring
+* CEFR Level Estimation
+* Session Reports & AI Insights
+* Conversation History
+* Daily Streak & Weekly Goals
+* Google & Guest Login
+* Freemium + Premium Subscription (SSLCommerz & Google Play Billing)
+* Light & Dark Mode
 
+**Tech Used**
+* Flutter (Material 3 Expressive)
+* Supabase (PostgreSQL)
+* FastAPI backend
+* LangGraph + LangChain + Groq (LLM-powered conversation agent)
+* SSLCommerz / Google Play Billing
+
+---
+
+### 🛒 E-Commerce App (Flutter + Firebase)
+A modern e-commerce application built with Flutter using Firebase as the backend and Riverpod for state management. The project follows a clean and scalable architecture while providing a complete online shopping experience.
+
+> Built as a complete end-to-end app using **Claude Code** as an AI-assisted development workflow — a space I'm actively exploring, though it isn't my primary/core skill.
+
+**Key Features**
 * Google Sign-In Authentication
 * Product Browsing & Categories
 * Product Search
@@ -70,7 +89,6 @@ A modern e-commerce application built with Flutter using Firebase as the backend
 * Responsive Material Design UI
 
 **Tech Used**
-
 * Flutter
 * Firebase Authentication
 * Cloud Firestore
@@ -79,12 +97,32 @@ A modern e-commerce application built with Flutter using Firebase as the backend
 
 ---
 
-### 🍔 Food Delivery App
+### 👗 Dressbite — E-Commerce Website (Production)
+🔗 **Live:** [dressbite.com](https://dressbite.com/)
 
+A full-featured e-commerce web platform for fashion/clothing sales, built end-to-end with a custom backend and a complete admin panel — currently live in production.
+
+> Built using **Claude Code** as an AI-assisted development workflow.
+
+**Key Features**
+* Full Admin Panel
+* Order Tracking
+* Analytics Dashboard
+* SEO Optimization
+* Courier Integration
+* Complete Online Shopping Flow
+
+**Tech Used**
+* Next.js (React)
+* Node.js + Express.js
+* MySQL
+
+---
+
+### 🍔 Food Delivery App
 A responsive food delivery application developed with Flutter and Supabase.
 
 **Features**
-
 * User Authentication
 * Product Categories
 * Favorites
@@ -94,7 +132,6 @@ A responsive food delivery application developed with Flutter and Supabase.
 * Responsive UI
 
 **Tech Used**
-
 * Flutter
 * Supabase
 * Riverpod
@@ -103,23 +140,18 @@ A responsive food delivery application developed with Flutter and Supabase.
 ---
 
 ### 📱 Native Android Applications
-
 Before transitioning to Flutter, I developed several Android applications using Java, PHP, and MySQL. These projects helped me build a strong understanding of Android development, backend integration, and RESTful APIs.
 
 #### Varadibo Reward
-
 A rewards platform where users complete tasks, earn points, and redeem rewards.
 
 #### TaskFlows
-
 A task management application designed to help users organize and manage their daily work efficiently.
 
 #### LifeLink
-
 A blood donation application that connects blood donors with recipients, making it easier to request and find blood during emergencies.
 
 Through these projects, I gained practical experience with:
-
 * User Authentication
 * CRUD Operations
 * REST API Integration
@@ -131,7 +163,6 @@ Through these projects, I gained practical experience with:
 ---
 
 ## 🌱 Currently Learning
-
 * Clean Architecture
 * Advanced Riverpod
 * Flutter Performance Optimization
@@ -141,7 +172,6 @@ Through these projects, I gained practical experience with:
 ---
 
 ## 🎯 Interests
-
 * Mobile Application Development
 * Software Architecture
 * UI/UX Design
@@ -152,8 +182,7 @@ Through these projects, I gained practical experience with:
 ---
 
 ## 📫 Connect With Me
-
-* **LinkedIn:** [www.linkedin.com/in/rakibul-islam-rakib-885518252](http://www.linkedin.com/in/rakibul-islam-rakib-885518252)
+* **LinkedIn:** [Rakibul Islam Rakib](https://www.linkedin.com/in/rakibul-islam-rakib-885518252)
 * **Email:** [mdrakibr883@gmail.com](mailto:mdrakibr883@gmail.com)
 
 Thanks for visiting my profile! I'm always open to learning, collaborating on interesting projects, and connecting with fellow developers.
